@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Positioning Rewriter"
+  short_description: "Rewrite resumes around capability positioning"
+  default_prompt: "Use $resume-positioning-rewriter to rewrite my resume for a target role with stronger capability positioning."
